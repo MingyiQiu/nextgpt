@@ -4,18 +4,17 @@ A full-stack AI SaaS platform that provides AI-powered text conversations and im
 
 # 🛠 Tech Stack
 
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=next.js&logoColor=8B5CF6)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=8B5CF6)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=8B5CF6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=8B5CF6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=A78BFA)
-![Prisma](https://img.shields.io/badge/Prisma-18181B?style=flat-square&logo=prisma&logoColor=A78BFA)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-18181B?style=flat-square&logo=googlegemini&logoColor=8B5CF6)
-![Better Auth](https://img.shields.io/badge/Better_Auth-18181B?style=flat-square&logo=betterauth&logoColor=8B5CF6)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-18181B?style=flat-square&logo=cloudinary&logoColor=A78BFA)
-![Stripe](https://img.shields.io/badge/Stripe-18181B?style=flat-square&logo=stripe&logoColor=8B5CF6)
-![Upstash](https://img.shields.io/badge/Upstash-18181B?style=flat-square&logo=upstash&logoColor=A78BFA)
-![Zustand](https://img.shields.io/badge/Zustand-18181B?style=flat-square&logo=zustand&logoColor=8B5CF6)
+![Next.js](https://img.shields.io/badge/Next.js-F3F0FF?style=flat-square&logo=next.js&logoColor=7C3AED)
+![React](https://img.shields.io/badge/React-F3F0FF?style=flat-square&logo=react&logoColor=7C3AED)
+![TypeScript](https://img.shields.io/badge/TypeScript-F3F0FF?style=flat-square&logo=typescript&logoColor=7C3AED)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-F3F0FF?style=flat-square&logo=tailwindcss&logoColor=7C3AED)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3F0FF?style=flat-square&logo=postgresql&logoColor=7C3AED)
+![Prisma](https://img.shields.io/badge/Prisma-F3F0FF?style=flat-square&logo=prisma&logoColor=7C3AED)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-F3F0FF?style=flat-square&logo=googlegemini&logoColor=7C3AED)
+![Better Auth](https://img.shields.io/badge/Better_Auth-F3F0FF?style=flat-square&logo=betterauth&logoColor=7C3AED)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-F3F0FF?style=flat-square&logo=cloudinary&logoColor=7C3AED)
+![Stripe](https://img.shields.io/badge/Stripe-F3F0FF?style=flat-square&logo=stripe&logoColor=7C3AED)
+![Upstash](https://img.shields.io/badge/Upstash-F3F0FF?style=flat-square&logo=upstash&logoColor=7C3AED)
 
 # ✨ Overview
 
@@ -25,7 +24,7 @@ Users can create an account, access AI-powered features, manage their usage cred
 
 The platform is built with scalability, security, and a seamless user experience in mind.
 
-# Authentication System
+# 🔐 Authentication System
 
 The authentication system provides secure account management powered by Better Auth.
 
@@ -54,7 +53,7 @@ _User login interface for secure account access._
 
 </div>
 
-# AI Text Generation
+# 📄 AI Text Generation
 
 The AI text generation feature provides intelligent conversations powered by Google Gemini.
 
@@ -75,9 +74,9 @@ _AI chat interface for interacting with Google Gemini._
 
 </div>
 
-# AI Image Generation
+# 🎨 AI Image Generation
 
-The AI image generation feature allows users to create images from text prompts using Image.io.
+The AI image generation feature enables users to generate images from text prompts using ImageKit.
 
 Users can:
 
@@ -95,7 +94,7 @@ _AI image generation interface for creating images from text prompts._
 
 </div>
 
-# Pricing & Payments
+# 💰 Pricing & Payments
 
 The payment system provides flexible subscription plans and secure payment processing powered by Stripe.
 
